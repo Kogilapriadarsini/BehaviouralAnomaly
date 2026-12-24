@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6497CF8630DA9C94003F7DBE /* WFBehaviouralAnomaly in Frameworks */ = {isa = PBXBuildFile; productRef = 6497CF8430DA9C94003F7DBE /* WFBehaviouralAnomaly */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6497CF6A30DA9C94003F7DBE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6497CF5430DA9C93003F7DBE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6497CF5B30DA9C93003F7DBE;
+			remoteInfo = BankingProject;
+		};
+		6497CF7430DA9C94003F7DBE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6497CF5430DA9C93003F7DBE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6497CF5B30DA9C93003F7DBE;
+			remoteInfo = BankingProject;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6497CF5C30DA9C93003F7DBE /* BankingProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BankingProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6497CF6930DA9C94003F7DBE /* BankingProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankingProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6497CF7330DA9C94003F7DBE /* BankingProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BankingProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6497CF5E30DA9C93003F7DBE /* BankingProject */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BankingProject;
+			sourceTree = "<group>";
+		};
+		6497CF6C30DA9C94003F7DBE /* BankingProjectTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BankingProjectTests;
+			sourceTree = "<group>";
+		};
+		6497CF7630DA9C94003F7DBE /* BankingProjectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BankingProjectUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6497CF5930DA9C93003F7DBE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				6497CF8630DA9C94003F7DBE /* WFBehaviouralAnomaly in Frameworks */,
+			);
+		};
+		6497CF6630DA9C94003F7DBE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		6497CF7030DA9C94003F7DBE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6497CF5330DA9C93003F7DBE = {
+			isa = PBXGroup;
+			children = (
+				6497CF5E30DA9C93003F7DBE /* BankingProject */,
+				6497CF6C30DA9C94003F7DBE /* BankingProjectTests */,
+				6497CF7630DA9C94003F7DBE /* BankingProjectUITests */,
+				6497CF5D30DA9C93003F7DBE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6497CF5D30DA9C93003F7DBE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6497CF5C30DA9C93003F7DBE /* BankingProject.app */,
+				6497CF6930DA9C94003F7DBE /* BankingProjectTests.xctest */,
+				6497CF7330DA9C94003F7DBE /* BankingProjectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6497CF5B30DA9C93003F7DBE /* BankingProject */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6497CF7B30DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProject" */;
+			buildPhases = (
+				6497CF5830DA9C93003F7DBE /* Sources */,
+				6497CF5930DA9C93003F7DBE /* Frameworks */,
+				6497CF5A30DA9C93003F7DBE /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				6497CF5E30DA9C93003F7DBE /* BankingProject */,
+			);
+			name = BankingProject;
+			packageProductDependencies = (
+				6497CF8430DA9C94003F7DBE /* WFBehaviouralAnomaly */,
+			);
+			productName = BankingProject;
+			productReference = 6497CF5C30DA9C93003F7DBE /* BankingProject.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6497CF6830DA9C94003F7DBE /* BankingProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6497CF7E30DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProjectTests" */;
+			buildPhases = (
+				6497CF6530DA9C94003F7DBE /* Sources */,
+				6497CF6630DA9C94003F7DBE /* Frameworks */,
+				6497CF6730DA9C94003F7DBE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6497CF6B30DA9C94003F7DBE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6497CF6C30DA9C94003F7DBE /* BankingProjectTests */,
+			);
+			name = BankingProjectTests;
+			productName = BankingProjectTests;
+			productReference = 6497CF6930DA9C94003F7DBE /* BankingProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6497CF7230DA9C94003F7DBE /* BankingProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6497CF8130DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProjectUITests" */;
+			buildPhases = (
+				6497CF6F30DA9C94003F7DBE /* Sources */,
+				6497CF7030DA9C94003F7DBE /* Frameworks */,
+				6497CF7130DA9C94003F7DBE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6497CF7530DA9C94003F7DBE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6497CF7630DA9C94003F7DBE /* BankingProjectUITests */,
+			);
+			name = BankingProjectUITests;
+			productName = BankingProjectUITests;
+			productReference = 6497CF7330DA9C94003F7DBE /* BankingProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6497CF5430DA9C93003F7DBE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					6497CF5B30DA9C93003F7DBE = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					6497CF6830DA9C94003F7DBE = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 6497CF5B30DA9C93003F7DBE;
+					};
+					6497CF7230DA9C94003F7DBE = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 6497CF5B30DA9C93003F7DBE;
+					};
+				};
+			};
+			buildConfigurationList = 6497CF5730DA9C93003F7DBE /* Build configuration list for PBXProject "BankingProject" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6497CF5330DA9C93003F7DBE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6497CF8530DA9C94003F7DBE /* XCLocalSwiftPackageReference "LocalPackages/WFBehaviouralAnomaly" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6497CF5D30DA9C93003F7DBE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6497CF5B30DA9C93003F7DBE /* BankingProject */,
+				6497CF6830DA9C94003F7DBE /* BankingProjectTests */,
+				6497CF7230DA9C94003F7DBE /* BankingProjectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6497CF5A30DA9C93003F7DBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		6497CF6730DA9C94003F7DBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		6497CF7130DA9C94003F7DBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6497CF5830DA9C93003F7DBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		6497CF6530DA9C94003F7DBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		6497CF6F30DA9C94003F7DBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6497CF6B30DA9C94003F7DBE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6497CF5B30DA9C93003F7DBE /* BankingProject */;
+			targetProxy = 6497CF6A30DA9C94003F7DBE /* PBXContainerItemProxy */;
+		};
+		6497CF7530DA9C94003F7DBE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6497CF5B30DA9C93003F7DBE /* BankingProject */;
+			targetProxy = 6497CF7430DA9C94003F7DBE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6497CF7930DA9C94003F7DBE /* Debug configuration for PBXProject "BankingProject" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6497CF7A30DA9C94003F7DBE /* Release configuration for PBXProject "BankingProject" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6497CF7C30DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProject" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T3482MK9U6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "Canyon Bank uses device motion to check for changes in phone handling during your demo session. Motion data stays on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6497CF7D30DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProject" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T3482MK9U6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "Canyon Bank uses device motion to check for changes in phone handling during your demo session. Motion data stays on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6497CF7F30DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProjectTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BankingProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BankingProject";
+			};
+			name = Debug;
+		};
+		6497CF8030DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProjectTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BankingProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BankingProject";
+			};
+			name = Release;
+		};
+		6497CF8230DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProjectUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BankingProject;
+			};
+			name = Debug;
+		};
+		6497CF8330DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProjectUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleApp.BankingProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BankingProject;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6497CF5730DA9C93003F7DBE /* Build configuration list for PBXProject "BankingProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6497CF7930DA9C94003F7DBE /* Debug configuration for PBXProject "BankingProject" */,
+				6497CF7A30DA9C94003F7DBE /* Release configuration for PBXProject "BankingProject" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		6497CF7B30DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6497CF7C30DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProject" */,
+				6497CF7D30DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProject" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		6497CF7E30DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6497CF7F30DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProjectTests" */,
+				6497CF8030DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProjectTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		6497CF8130DA9C94003F7DBE /* Build configuration list for PBXNativeTarget "BankingProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6497CF8230DA9C94003F7DBE /* Debug configuration for PBXNativeTarget "BankingProjectUITests" */,
+				6497CF8330DA9C94003F7DBE /* Release configuration for PBXNativeTarget "BankingProjectUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6497CF8530DA9C94003F7DBE /* XCLocalSwiftPackageReference "LocalPackages/WFBehaviouralAnomaly" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LocalPackages/WFBehaviouralAnomaly;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6497CF8430DA9C94003F7DBE /* WFBehaviouralAnomaly */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6497CF8530DA9C94003F7DBE /* XCLocalSwiftPackageReference "LocalPackages/WFBehaviouralAnomaly" */;
+			productName = WFBehaviouralAnomaly;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6497CF5430DA9C93003F7DBE /* Project object */;
+	validationLevel = 1;
+}
